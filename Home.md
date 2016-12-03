@@ -14,6 +14,5 @@ Assets:
 * https://sakuraapi.slack.com
 * https://gitter.im/sakuraapi
 * https://github.com/sakuraapi
-* https://bitbucket.org/sakuraapi/
 * https://gitlab.com/sakuraapi
-* Twitter: TheSakuraApi (email jp+sakura@poveda.net)
+* https://groups.google.com/forum/#!forum/sakuraapi
