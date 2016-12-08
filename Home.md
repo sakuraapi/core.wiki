@@ -9,6 +9,8 @@ Integrations
 * https://github.com/nodemailer/nodemailer ??(Email)
 * https://github.com/request/request (HTTP Requests) 
 
+Code Quality / CI, etc
+* https://codeclimate.com/github/sakuraapi/api (?)
 
 Assets:
 * https://sakuraapi.slack.com
