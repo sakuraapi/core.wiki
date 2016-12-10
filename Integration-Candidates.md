@@ -13,9 +13,3 @@ Integrations
 Code Quality / CI, etc
 * https://codeclimate.com/github/sakuraapi/api (?)
 
-Assets:
-* https://sakuraapi.slack.com
-* https://gitter.im/sakuraapi
-* https://github.com/sakuraapi
-* https://gitlab.com/sakuraapi
-* https://groups.google.com/forum/#!forum/sakuraapi
