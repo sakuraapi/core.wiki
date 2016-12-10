@@ -7,7 +7,8 @@ Integrations
 * https://github.com/Automattic/mongoose (MongoDB)
 * https://github.com/balderdashy/waterline ??(ORM)
 * https://github.com/nodemailer/nodemailer ??(Email)
-* https://github.com/request/request (HTTP Requests) 
+* https://github.com/request/request (HTTP Requests)
+* https://github.com/helmetjs/helmet
 
 Code Quality / CI, etc
 * https://codeclimate.com/github/sakuraapi/api (?)
