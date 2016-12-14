@@ -1,1 +1,1 @@
-Hi.
+Want to talk about SakuraAPI?: https://groups.google.com/forum/#!forum/sakuraapi
