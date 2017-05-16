@@ -16,4 +16,7 @@
 * `git log --first-parent --oneline`
 * `git tag -a vX.Y.Z <<commit hash from last command>> -m “vX.Y.Z”` 
 
-Push with tags
+Push with tags to origin
+
+# Publish NPM package
+* `npm publish`
