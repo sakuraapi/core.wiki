@@ -14,6 +14,6 @@
 * `git checkout master`
 * `git merge <<commit hash>> --no-ff -m "merge vX.Y.Z"`
 * `git log --first-parent --oneline`
-* `git tag -a vX.Y.Z <<commit hash from last command>>`
+* `git tag -a vX.Y.Z <<commit hash from last command>> -m “vX.Y.Z”` 
 
 Push with tags
