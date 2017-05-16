@@ -1,0 +1,18 @@
+# Prerequisites
+* Make sure everything being released is on the develop branch
+* Make sure you are releasing from the intended commit (currently this should be the head of the develop branch since there is only one developer)
+
+# Qualification
+* Make sure package.json has the correct version set
+* Make sure all tests are passing (`npm test`)
+* Make sure lint passes (`npm run lint`)
+* Make sure you're logged into a user that can publish to @sakuraapi (`npm whoami`)
+* Make sure there's no obvious security issue (`npm run nsp check`)
+
+# Merge to Master
+* `git checkout master`
+* `git merge <<commit hash>> --no-ff -m "merge vX.Y.Z"`
+* `git log --first-parent --oneline`
+* `git tag -a vX.Y.Z <<commit hash from last command>>`
+
+Push with tags
