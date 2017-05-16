@@ -9,6 +9,7 @@
 * Make sure you're logged into a user that can publish to @sakuraapi (`npm whoami`)
 * Make sure there's no obvious security issue (`npm run nsp check`)
 * Make sure documentation is up to date for release
+* Make sure Travis CI is passing on develop before publishing... 
 
 # Merge to Master
 * `git checkout master`
