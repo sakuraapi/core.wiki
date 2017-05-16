@@ -8,6 +8,7 @@
 * Make sure lint passes (`npm run lint`)
 * Make sure you're logged into a user that can publish to @sakuraapi (`npm whoami`)
 * Make sure there's no obvious security issue (`npm run nsp check`)
+* Make sure documentation is up to date for release
 
 # Merge to Master
 * `git checkout master`
