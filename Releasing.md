@@ -1,6 +1,7 @@
 # Prerequisites
 * Make sure everything being released is on the develop branch
 * Make sure you are releasing from the intended commit (currently this should be the head of the develop branch since there is only one developer)
+* Make sure your package.json makes sense (fix any temporary dependencies that point to `file:`, etc.)
 
 # Qualification
 * Make sure package.json has the correct version set
