@@ -27,4 +27,6 @@
 * Push with tags to origin
 
 # Publish NPM package
+
+* update release notes on github
 * `npm publish`
