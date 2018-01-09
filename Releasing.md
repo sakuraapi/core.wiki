@@ -11,9 +11,12 @@
 * Make sure Travis CI is passing on develop before publishing... 
 
 # Merge to Master
-Run `m2m`
+## Automagically
 
-Manually:
+* Run `m2m`
+
+## Manually:
+
 * make sure tests are passing: `npm test`
 * make sure `npx nsp check` passes
 * make sure `npm run lint` is in an acceptable state
@@ -21,8 +24,7 @@ Manually:
 * `git merge <<commit hash>> --no-ff -m "merge vX.Y.Z"`
 * `git log --first-parent --oneline`
 * `git tag -a vX.Y.Z <<commit hash from last command>> -m “vX.Y.Z”` 
-
-Push with tags to origin
+* Push with tags to origin
 
 # Publish NPM package
 * `npm publish`
