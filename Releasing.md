@@ -6,14 +6,17 @@
 
 # Qualification
 * Make sure package.json has the correct version set
-* Make sure lint passes (`npm run lint`) -- run lint before tests to make sure nothing breaks after linting
-* Make sure all tests are passing (`npm test`)
 * Make sure you're logged into a user that can publish to @sakuraapi (`npm whoami`)
-* Make sure there's no obvious security issue (`npm run nsp check`)
 * Make sure documentation is up to date for release
 * Make sure Travis CI is passing on develop before publishing... 
 
 # Merge to Master
+Run `m2m`
+
+Manually:
+* make sure tests are passing: `npm test`
+* make sure `npx nsp check` passes
+* make sure `npm run lint` is in an acceptable state
 * `git checkout master`
 * `git merge <<commit hash>> --no-ff -m "merge vX.Y.Z"`
 * `git log --first-parent --oneline`
