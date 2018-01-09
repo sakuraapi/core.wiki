@@ -30,3 +30,4 @@
 
 * update release notes on github
 * `npm publish`
+* close milestone
