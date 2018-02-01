@@ -4,3 +4,4 @@ Assets:
 * https://github.com/sakuraapi
 * https://gitlab.com/sakuraapi
 * https://groups.google.com/forum/#!forum/sakuraapi
+* https://sakuraapiblog.wordpress.com
